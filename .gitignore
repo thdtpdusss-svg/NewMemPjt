@@ -1,0 +1,36 @@
+# Eclipse 작업 환경 파일
+.metadata/
+.recommenders/
+RemoteSystemsTempFiles/
+
+# Java 컴파일 및 빌드 파일
+build/
+bin/
+target/
+out/
+*.class
+
+# Tomcat 서버 설정 및 임시 파일
+/Servers/
+tmp/
+temp/
+work/
+logs/
+*.log
+
+# 배포 파일
+*.war
+*.ear
+
+# 운영체제 관련 파일
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 개인 환경 및 보안 설정 파일
+.env
+.env.*
+!.env.example
+
+# JDBC 드라이버는 GitHub에 포함
+!**/WEB-INF/lib/*.jar
