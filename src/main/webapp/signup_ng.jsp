@@ -8,7 +8,7 @@
 </head>
 <body>
 
-	SIGNUP OK!!
+	SIGNUP NG!!
 
 </body>
 </html>
